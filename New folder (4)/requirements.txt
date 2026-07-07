@@ -1,0 +1,14 @@
+# =============================================================================
+# Rural AI Chat Assistant — requirements.txt
+# =============================================================================
+# All runtime dependencies for the Streamlit application.
+#
+# Install with:  pip install -r requirements.txt
+# Launch with:   streamlit run app.py
+# =============================================================================
+
+# Streamlit — web application framework that powers the entire UI
+streamlit>=1.32.0
+
+# Requests — HTTP library used to POST messages to the /chat API endpoint
+requests>=2.31.0
